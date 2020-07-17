@@ -89,4 +89,4 @@ You can set horizontal `ticksInterval` to increase spacing between the bars. For
 
 ## Example
 
-Please see example project at `/Examples/BarChartExample-iOS/BarChartExample-iOS.xcodeproj`
+Please see example projects at `~/Examples`
