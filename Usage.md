@@ -24,3 +24,36 @@ BarChartView()
 ```
 
 *Note `frame` is a default SwiftUI view modifier.*
+
+## Styling chart
+
+### Background colour
+
+You can set background colour by using default SwiftUI modifier
+
+`.foregroundColor(.white)`
+
+### Drop shadow
+
+If you want to achieve similar drop shadow effect as in the example project. By adding `shadow` modifier in `RoundedRectangle` and placing all together in a `ZStack`
+
+```
+ZStack {
+    RoundedRectangle(cornerRadius: 5)
+        .foregroundColor(.white)
+        .padding(5)
+        .shadow(color: .black, radius: 5)
+    BarChartView()
+        .modifying(\.config, value: self.config)
+        .modifying(\.config.data.entries, value: self.entries)
+        .padding(15)
+        .foregroundColor(.white)
+}.frame(height: 300)
+```
+
+
+
+
+
+
+
