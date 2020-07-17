@@ -10,7 +10,9 @@ Declare `ChartConfiguration` class in your view for all chart modifications
 
 `var entries: [ChartDataEntry] = []`
 
-You can also use `@State` on this property to reactively update you chart. Alternatively, you can set new entries directly to the `config`
+You can use `@State` on this property to reactively update your chart. Alternatively, you can set new entries directly to the `config`
+
+`self.config.data.entries = newEntries`
 
 ## Creating the View
 
