@@ -6,7 +6,7 @@ Declare `ChartConfiguration` class in your view for all chart modifications.
 
 ## Chart data
 
-`ChartDataEntry` class represents a single entry in the chart with x and y coordinate. Prepare an array of entries for adding to the chart.
+`ChartDataEntry` class represents a single entry in the chart with x- and y- coordinate. Prepare an array of entries for adding to the chart.
 
 `var entries: [ChartDataEntry] = []`
 
@@ -63,7 +63,7 @@ You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both
 
 *Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
 
-### y Axis
+### y- Axis
 
 You can define custom value formatter if you want to format y values.
 
@@ -78,7 +78,7 @@ Also, there is `minTicksSpacing` property which defines minimum spacing between 
 
 `.modifying(\.config.yAxis.minTicksSpacing, value: 30.0)`
 
-### x Axis
+### x- Axis
 
 You can set horizontal `ticksInterval` to increase spacing between the bars. For example, if you need to show quarterly earnings by year.
 
