@@ -65,7 +65,7 @@ You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both
 
 ### y- Axis
 
-You can define custom value formatter if you want to format y values.
+You can define custom value formatter if you want to format y- values.
 
 ```
 .modifying(\.config.yAxis.formatter, value: { (value, decimals) in
@@ -84,7 +84,7 @@ You can set horizontal `ticksInterval` to increase spacing between the bars. For
 
 `.modifying(\.config.xAxis.ticksInterval, value: 4)`
 
-*Note: y axis handles labels overlapping itself by incrementing interval by 1 until all labels are fitted.*
+*Note: x- axis handles labels overlapping itself by incrementing interval by 1 until all labels are fitted.*
 
 
 ## Example
