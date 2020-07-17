@@ -23,4 +23,4 @@ BarChartView()
 .frame(height: 300)
 ```
 
-Note `frame` is a default SwiftUI view modifier.
+*Note `frame` is a default SwiftUI view modifier.*
