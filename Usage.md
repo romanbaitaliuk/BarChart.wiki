@@ -6,7 +6,7 @@ Declare `ChartConfiguration` class in your view for all chart modifications.
 
 ## Chart data
 
-`ChartDataEntry` class represents a single entry in the chart with x- and y-coordinate. Prepare an array of entries for adding to the chart.
+`ChartDataEntry` class represents a single entry in the chart with x and y coordinate. Prepare an array of entries for adding to the chart.
 
 `var entries: [ChartDataEntry] = []`
 
@@ -50,7 +50,7 @@ ZStack {
 }.frame(height: 300)
 ```
 
-## Styling Axis
+## Styling axes
 
 You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both axes.
 
@@ -62,5 +62,23 @@ You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both
 ```
 
 *Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
+
+### y Axis
+
+You can define custom value formatter if you want to format y values.
+
+```
+.modifying(\.config.yAxis.formatter, value: { (value, decimals) in
+    let format = value == 0 ? "" : "b"
+    return String(format: "%.\(decimals)f\(format)", value)
+})
+```
+
+Also, there is `minTicksSpacing` property which defines minimum spacing between the ticks in pixels.
+
+`.modifying(\.config.yAxis.minTicksSpacing, value: 30.0)`
+
+### x Axis
+
 
 Please see example project at `/Examples/BarChartExample-iOS/BarChartExample-iOS.xcodeproj`
