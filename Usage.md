@@ -47,7 +47,6 @@ ZStack {
         .modifying(\.config, value: self.config)
         .modifying(\.config.data.entries, value: self.entries)
         .padding(15)
-        .foregroundColor(.white)
 }.frame(height: 300)
 ```
 
@@ -57,3 +56,4 @@ ZStack {
 
 
 
+Please see example project at `/Examples/BarChartExample-iOS/BarChartExample-iOS.xcodeproj`
