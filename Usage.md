@@ -84,7 +84,7 @@ You can set horizontal `ticksInterval` to increase spacing between the bars. For
 
 `.modifying(\.config.xAxis.ticksInterval, value: 4)`
 
-*Note: y axis handles labels overlapping itself by incrementing interval by one until all labels are fitted.*
+*Note: y axis handles labels overlapping itself by incrementing interval by 1 until all labels are fitted.*
 
 
 ## Example
