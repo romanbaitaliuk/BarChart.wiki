@@ -18,12 +18,12 @@ You can use `@State` on this property to reactively update your chart. Alternati
 
 ```
 BarChartView()
-.modifying(\.config, value: self.config)
-.modifying(\.config.data.entries, value: self.entries)
-.frame(height: 300)
+    .modifying(\.config, value: self.config)
+    .modifying(\.config.data.entries, value: self.entries)
+    .frame(height: 300)
 ```
 
-*Note `frame` is a default SwiftUI view modifier.*
+*Note: `frame` is a default SwiftUI view modifier.*
 
 ## Styling chart
 
@@ -50,10 +50,17 @@ ZStack {
 }.frame(height: 300)
 ```
 
+## Styling Axis
 
+You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both axes.
 
+```
+.modifying(\.config.xAxis.labelsColor, value: .gray)
+.modifying(\.config.xAxis.ticksColor, value: .gray)
+.modifying(\.config.xAxis.labelsCTFont, value: CTFontCreateWithName(("SFProText-Regular" as CFString), 10, nil))
+.modifying(\.config.xAxis.ticksDash, value: [2, 4])
+```
 
-
-
+*Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
 
 Please see example project at `/Examples/BarChartExample-iOS/BarChartExample-iOS.xcodeproj`
