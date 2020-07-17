@@ -35,7 +35,7 @@ You can set background colour by using default SwiftUI modifier
 
 ### Drop shadow
 
-If you want to achieve similar drop shadow effect as in the example project. By adding `shadow` modifier in `RoundedRectangle` and placing all together in a `ZStack`
+If you want to achieve similar drop shadow effect as in the example project. Add `shadow` modifier in `RoundedRectangle` and place it with chart view in the `ZStack`.
 
 ```
 ZStack {
