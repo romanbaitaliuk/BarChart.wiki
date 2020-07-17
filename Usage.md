@@ -12,9 +12,9 @@ Declare `ChartConfiguration` class in your view for all chart modifications
 
 ## Creating the View
 
-`
+```
 BarChartView()
 .modifying(\.config, value: self.config)
 .modifying(\.config.data.entries, value: self.entries)
 .frame(height: 300)
-`
+```
