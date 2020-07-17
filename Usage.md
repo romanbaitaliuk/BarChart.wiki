@@ -82,7 +82,9 @@ Also, there is `minTicksSpacing` property which defines minimum spacing between 
 
 You can set horizontal `ticksInterval` to increase spacing between the bars. For example, if you need to show quarterly earnings by year.
 
-*Note: the chart handles labels overlapping itself by incrementing interval by one until all labels are fitted.*
+`.modifying(\.config.xAxis.ticksInterval, value: 4)`
+
+*Note: y axis handles labels overlapping itself by incrementing interval by one until all labels are fitted.*
 
 
 ## Example
