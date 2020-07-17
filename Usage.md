@@ -80,5 +80,11 @@ Also, there is `minTicksSpacing` property which defines minimum spacing between 
 
 ### x Axis
 
+You can set horizontal `ticksInterval` to increase spacing between the bars. For example, if you need to show quarterly earnings by year.
+
+*Note: the chart handles labels overlapping itself by incrementing interval by one until all labels are fitted.*
+
+
+## Example
 
 Please see example project at `/Examples/BarChartExample-iOS/BarChartExample-iOS.xcodeproj`
