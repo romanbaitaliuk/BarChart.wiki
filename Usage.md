@@ -8,18 +8,15 @@ Declare `ChartConfiguration` class in your view for all chart modifications.
 
 `ChartDataEntry` class represents a single entry in the chart with x- and y- coordinate. Prepare an array of entries for adding to the chart.
 
-`var entries: [ChartDataEntry] = []`
-
-You can use `@State` on this property to reactively update your chart. Alternatively, you can apply new entries directly to the config.
-
 `self.config.data.entries = newEntries`
 
 ## Creating the View
 
 ```
-BarChartView()
-    .modifying(\.config, value: self.config)
-    .modifying(\.config.data.entries, value: self.entries)
+BarChartView(config: self.config)
+    .onAppear() {
+        self.config.data.entries = newEntries
+    }
     .frame(height: 300)
 ```
 
@@ -43,9 +40,10 @@ ZStack {
         .foregroundColor(.white)
         .padding(5)
         .shadow(color: .black, radius: 5)
-    BarChartView()
-        .modifying(\.config, value: self.config)
-        .modifying(\.config.data.entries, value: self.entries)
+    BarChartView(config: self.config)
+        .onAppear() {
+            self.config.data.entries = newEntries
+        }
         .padding(15)
 }.frame(height: 300)
 ```
@@ -55,10 +53,10 @@ ZStack {
 You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both axes.
 
 ```
-.modifying(\.config.xAxis.labelsColor, value: .gray)
-.modifying(\.config.xAxis.ticksColor, value: .gray)
-.modifying(\.config.xAxis.labelsCTFont, value: CTFontCreateWithName(("SFProText-Regular" as CFString), 10, nil))
-.modifying(\.config.xAxis.ticksDash, value: [2, 4])
+self.config.xAxis.labelsColor = .gray
+self.config.xAxis.ticksColor = .gray
+self.config.xAxis.labelsCTFont = CTFontCreateWithName(("SFProText-Regular" as CFString), 10, nil)
+self.config.xAxis.ticksDash = [2, 4]
 ```
 
 *Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
@@ -68,21 +66,21 @@ You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both
 You can define custom value formatter if you want to format y- values.
 
 ```
-.modifying(\.config.yAxis.formatter, value: { (value, decimals) in
+self.config.yAxis.formatter = { (value, decimals) in
     let format = value == 0 ? "" : "b"
     return String(format: "%.\(decimals)f\(format)", value)
-})
+}
 ```
 
 Also, there is `minTicksSpacing` property which defines minimum spacing between the ticks in pixels.
 
-`.modifying(\.config.yAxis.minTicksSpacing, value: 30.0)`
+`self.config.yAxis.minTicksSpacing = 30.0`
 
 ### x- Axis
 
 You can set horizontal `ticksInterval` to increase spacing between the bars. For example, if you need to show quarterly earnings by year.
 
-`.modifying(\.config.xAxis.ticksInterval, value: 4)`
+`self.config.xAxis.ticksInterval = 4`
 
 *Note: x- axis handles labels overlapping itself by incrementing interval by 1 until all labels are fitted.*
 
