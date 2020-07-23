@@ -15,7 +15,7 @@ Declare `ChartConfiguration` class in your view for all chart modifications.
 ```
 BarChartView(config: self.config)
     .onAppear() {
-        self.config.data.entries = newEntries
+        self.config.data.entries = self.createEntries()
     }
     .frame(height: 300)
 ```
