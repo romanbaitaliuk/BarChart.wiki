@@ -30,6 +30,39 @@ You can set background colour by using default SwiftUI modifier
 
 `.foregroundColor(.white)`
 
+### Label's Font
+
+You can set labels font for both axes
+
+`self.config.labelsCTFont = CTFontCreateWithName(("SFProText-Regular" as CFString), 10, nil)`
+
+*Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
+
+### Animation
+
+You can apply nice animation for your chart by using default SwiftUI modifier
+
+```
+BarChartView(config: self.config)
+    .onAppear() {
+        self.config.data.entries = self.createEntries()
+    }
+    .animation(.easeInOut)
+    .frame(height: 300)
+```
+
+### Reactive data changes
+
+You can update your chart reactively by modifying `config` property
+
+```
+BarChartView(config: self.config)
+    .onTapGesture {
+        self.config.data.entries = self.createEntries()
+    }
+    .frame(height: 300)
+```
+
 ### Drop shadow
 
 If you want to achieve similar drop shadow effect as in the example project. Add `shadow` modifier in `RoundedRectangle` and place it with `BarChartView` to the `ZStack`.
@@ -55,11 +88,8 @@ You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both
 ```
 self.config.xAxis.labelsColor = .gray
 self.config.xAxis.ticksColor = .gray
-self.config.xAxis.labelsCTFont = CTFontCreateWithName(("SFProText-Regular" as CFString), 10, nil)
 self.config.xAxis.ticksDash = [2, 4]
 ```
-
-*Note: you need to use `CTFont` because `Font` doesn't support attributed string size.*
 
 ### y- Axis
 
