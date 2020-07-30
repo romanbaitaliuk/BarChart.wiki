@@ -22,6 +22,6 @@ BarChartView(config: self.config)
 
 *Note: `frame` is a default SwiftUI view modifier.*
 
-### Example
+### Examples
 
 Please see example projects at `~/Examples`
