@@ -1,8 +1,8 @@
 <h3 align="center">SwiftUI BarChart</h3> 
 
-<center>
-<img src="https://github.com/dawigr/BarChart/blob/master/Resources/bar-chart-screenshot.png"/>
-</center>
+<p align="center">
+ <img src="https://github.com/dawigr/BarChart/blob/master/Resources/bar-chart-screenshot.png" width="700">
+</p>
 
 Lightweight and easy to use SwiftUI chart library for all Apple platforms
 
