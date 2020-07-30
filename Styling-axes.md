@@ -1,4 +1,4 @@
-You can set `labelsColor`, `ticksColor`, `labelsCTFont` and `ticksDash` for both axes.
+You can set `labelsColor`, `ticksColor` and `ticksDash` for both axes.
 
 ```
 self.config.xAxis.labelsColor = .gray
