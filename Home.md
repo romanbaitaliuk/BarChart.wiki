@@ -9,5 +9,5 @@ Lightweight and easy to use SwiftUI chart library for all Apple platforms
 ### Guides
 
 1. [[Basic Usage]]
-2. [[Styling axes]]
-3. [[Styling chart]]
+2. [[Styling Axes]]
+3. [[Styling Chart]]
