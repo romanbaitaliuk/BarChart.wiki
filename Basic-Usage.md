@@ -1,16 +1,16 @@
-## Chart Configuration
+### Chart Configuration
 
 Declare `ChartConfiguration` class in your view for all chart modifications.
 
 `let config = ChartConfiguration()` 
 
-## Chart data
+### Chart data
 
 `ChartDataEntry` class represents a single entry in the chart with x- and y- coordinate. Prepare an array of entries for adding to the chart.
 
 `self.config.data.entries = newEntries`
 
-## Creating the View
+### Creating the View
 
 ```
 BarChartView(config: self.config)
@@ -22,6 +22,6 @@ BarChartView(config: self.config)
 
 *Note: `frame` is a default SwiftUI view modifier.*
 
-## Example
+### Example
 
 Please see example projects at `~/Examples`
