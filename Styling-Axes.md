@@ -3,7 +3,7 @@ You can set `labelsColor`, `ticksColor` and `ticksDash` for both axes.
 ```
 self.config.xAxis.labelsColor = .gray
 self.config.xAxis.ticksColor = .gray
-self.config.xAxis.ticksDash = [2, 4]
+self.config.xAxis.ticksStyle = StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [2, 4])
 ```
 
 ### y- Axis
